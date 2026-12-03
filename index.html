@@ -80,11 +80,11 @@
       .focus-word { width: 11ch; text-align: left; vertical-align: baseline; }
       .focus-word.swap { animation: wordFade .5s ease; }
       .avatar {
-        width: clamp(132px, 38vw, 150px);
-        height: clamp(132px, 38vw, 150px);
-        flex: 0 0 clamp(132px, 38vw, 150px);
+        width: clamp(100px, 30vw, 132px);
+        height: clamp(100px, 30vw, 132px);
+        flex: 0 0 clamp(100px, 30vw, 132px);
       }
-      .hero-head h1 { font-size: clamp(2.35rem, 11vw, 3.25rem); }
+      .hero-head h1 { min-width: 0; font-size: clamp(2rem, 9vw, 3.25rem); }
     }
     @media (min-width: 640px) {
       .hero { padding: 32px 40px; }
@@ -109,7 +109,7 @@
       .reveal, .focus-word.swap, .dot::after { animation: none; opacity: 1; transform: none; }
     }
 
-    .hero-head { display: flex; align-items: center; gap: clamp(18px, 3vw, 24px); flex-wrap: nowrap; }
+    .hero-head { display: flex; align-items: center; gap: clamp(18px, 3vw, 24px); flex-wrap: wrap; min-width: 0; }
     .avatar {
       width: 132px;
       height: 132px;
